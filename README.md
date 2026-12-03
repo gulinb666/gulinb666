@@ -1,28 +1,28 @@
 <h2 align="center">Reach me on <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50"></h2>
 <p align="center">
     <a href="" target="_blank">
-        <img src="https://img.shields.io/badge/blog-%E6%B5%B7%E6%8B%A5%E5%8D%9A%E5%AE%A2-d42328?style=flat&logo=bitdefender" alt="残颜个人博客">
+        <img src="https://img.shields.io/badge/blog-残颜个人博客-d42328?style=flat&logo=bitdefender" alt="残颜个人博客">
     </a>
     <a href="" target="_blank">
-        <img src="https://img.shields.io/badge/game-海拥游戏-yellow.svg" alt="1500+网页游戏">
+        <img src="https://img.shields.io/badge/game-残颜游戏-yellow.svg" alt="1500+网页游戏">
     </a>
     <a href="" target="_blank">
-        <img src="https://img.shields.io/badge/code-%E6%B5%B7%E6%8B%A5%E8%B5%84%E6%BA%90%E5%BA%93-black.svg" alt="本站项目由残颜资源库托管">
+        <img src="https://img.shields.io/badge/code-残颜资源库-black.svg" alt="本站项目由残颜资源库托管">
     </a>
     <a href="" target="_blank">
-        <img src="https://img.shields.io/badge/nav-%E6%B5%B7%E6%8B%A5%E5%AF%BC%E8%88%AA%E7%BD%91-green.svg" alt="残颜导航，1600+网址">
+        <img src="https://img.shields.io/badge/nav-残颜导航-green.svg" alt="残颜导航，1600+网址">
     </a>
     <a href="" target="_blank">
-        <img src="https://img.shields.io/badge/tools-海拥工具大全-orange?style=flat&logo=jsDelivr" alt="一站式轻松构建小程序、Web网站、移动应用">
+        <img src="https://img.shields.io/badge/tools-残颜工具大全-orange?style=flat&logo=jsDelivr" alt="一站式轻松构建小程序、Web网站、移动应用">
     </a>    
     <a href="" target="_blank">
         <img src="https://img.shields.io/badge/csdn-CSDN-critical" alt="CSDN">
     </a>
     <a href="" target="_blank">
-        <img src="https://img.shields.io/badge/juejin-%E6%8E%98%E9%87%91-blue.svg" alt="掘金">
+        <img src="https://img.shields.io/badge/juejin-残颜-blue.svg" alt="掘金">
     </a>
     <a href="" target="_blank">
-        <img src="https://img.shields.io/badge/bilibili-%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9-ff69b4" alt="哔哩哔哩">
+        <img src="https://img.shields.io/badge/bilibili-残颜-ff69b4" alt="哔哩哔哩">
     </a>
 </p>
 <p align="center">
