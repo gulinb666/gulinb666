@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="132" viewBox="0 0 900 132" fill="none">
+  <g font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="18" font-weight="600" fill="#8a4a6d" text-anchor="middle">
+    <rect x="20" y="12" width="200" height="46" rx="23" fill="#ffe1ee" stroke="#ffb3d1" stroke-width="1.5"/>
+    <text x="120" y="41">个人博客</text>
+
+    <rect x="240" y="12" width="200" height="46" rx="23" fill="#f3e6ff" stroke="#d8bdf7" stroke-width="1.5"/>
+    <text x="340" y="41">资源库</text>
+
+    <rect x="460" y="12" width="200" height="46" rx="23" fill="#e4f1fb" stroke="#a8d8ea" stroke-width="1.5"/>
+    <text x="560" y="41">导航</text>
+
+    <rect x="680" y="12" width="200" height="46" rx="23" fill="#fff2dd" stroke="#ffd6a5" stroke-width="1.5"/>
+    <text x="780" y="41">工具大全</text>
+
+    <rect x="20" y="74" width="200" height="46" rx="23" fill="#ffe8f0" stroke="#ff9ecd" stroke-width="1.5"/>
+    <text x="120" y="103">Bilibili</text>
+
+    <rect x="240" y="74" width="200" height="46" rx="23" fill="#ffe1ee" stroke="#ffb3d1" stroke-width="1.5"/>
+    <text x="340" y="103">CSDN</text>
+
+    <rect x="460" y="74" width="200" height="46" rx="23" fill="#f3e6ff" stroke="#c9b6f5" stroke-width="1.5"/>
+    <text x="560" y="103">掘金</text>
+
+    <rect x="680" y="74" width="200" height="46" rx="23" fill="#e7f5ee" stroke="#b8e0d2" stroke-width="1.5"/>
+    <text x="780" y="103">小游戏</text>
+  </g>
+</svg>

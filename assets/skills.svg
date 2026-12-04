@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="128" viewBox="0 0 880 128" fill="none">
+  <g font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="17" font-weight="600" fill="#7d4b6b" text-anchor="middle">
+    <rect x="25" y="10" width="150" height="46" rx="23" fill="#ffe1ee" stroke="#ffb3d1" stroke-width="1.5"/>
+    <text x="100" y="39">Java</text>
+
+    <rect x="195" y="10" width="150" height="46" rx="23" fill="#f3e6ff" stroke="#d8bdf7" stroke-width="1.5"/>
+    <text x="270" y="39">C</text>
+
+    <rect x="365" y="10" width="150" height="46" rx="23" fill="#e4f1fb" stroke="#a8d8ea" stroke-width="1.5"/>
+    <text x="440" y="39">C++</text>
+
+    <rect x="535" y="10" width="150" height="46" rx="23" fill="#fff2dd" stroke="#ffd6a5" stroke-width="1.5"/>
+    <text x="610" y="39">HTML5</text>
+
+    <rect x="705" y="10" width="150" height="46" rx="23" fill="#ffe8f0" stroke="#ff9ecd" stroke-width="1.5"/>
+    <text x="780" y="39">CSS3</text>
+
+    <rect x="25" y="72" width="150" height="46" rx="23" fill="#e7f5ee" stroke="#b8e0d2" stroke-width="1.5"/>
+    <text x="100" y="101">Spring</text>
+
+    <rect x="195" y="72" width="150" height="46" rx="23" fill="#ffe8f0" stroke="#ff9ecd" stroke-width="1.5"/>
+    <text x="270" y="101">PHP</text>
+
+    <rect x="365" y="72" width="150" height="46" rx="23" fill="#e4f1fb" stroke="#a8d8ea" stroke-width="1.5"/>
+    <text x="440" y="101">Python</text>
+
+    <rect x="535" y="72" width="150" height="46" rx="23" fill="#f3e6ff" stroke="#c9b6f5" stroke-width="1.5"/>
+    <text x="610" y="101">Bootstrap</text>
+
+    <rect x="705" y="72" width="150" height="46" rx="23" fill="#fff2dd" stroke="#ffd6a5" stroke-width="1.5"/>
+    <text x="780" y="101">Git</text>
+  </g>
+</svg>
