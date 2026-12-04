@@ -64,9 +64,9 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/PHP-ff4d8d?style=flat-square&logo=php&logoColor=white" alt="php" />
-  <img src="https://img.shields.io/badge/Java-ff5c95?style=flat-square&logo=openjdk&logoColor=white" alt="java" />
-  <img src="https://img.shields.io/badge/Vue-e8439a?style=flat-square&logo=vuedotjs&logoColor=white" alt="vue" />
-  <img src="https://img.shields.io/badge/Spring_Cloud-d93fa6?style=flat-square&logo=spring&logoColor=white" alt="springcloud" />
+  <img src="https://img.shields.io/badge/Java-ff6fa5?style=flat-square&logo=openjdk&logoColor=white" alt="java" />
+  <img src="https://img.shields.io/badge/Vue-ff85b3?style=flat-square&logo=vuedotjs&logoColor=white" alt="vue" />
+  <img src="https://img.shields.io/badge/Spring_Cloud-ff9ec0?style=flat-square&logo=spring&logoColor=white" alt="springcloud" />
 </p>
 
 <h3 align="center">
@@ -113,9 +113,9 @@
 </p>
 
 <p align="center">
-  <i>bug 会有的，草莓也会有的。</i>
+  <i>bug 会有的，草莓也会有的 · 先跑通，才好看</i>
 </p>
 
 <p align="center">
-  <i>先跑通，才好看。</i>
+  <sub>2026 · 慢慢更新中 🌸</sub>
 </p>
