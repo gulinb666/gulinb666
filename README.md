@@ -1,77 +1,121 @@
-<div align="center">
+<h1 align="center">旧梦残颜</h1>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=ffb3d1,ff8fb4,ff6fa5&height=200&section=header&text=%E6%97%A7%E6%A2%A6%E6%AE%8B%E9%A2%9C&fontSize=44&fontColor=ffffff&animation=twinkling&desc=%E4%BB%8A%E5%A4%A9%E4%B9%9F%E5%9C%A8%E5%86%99%E4%BB%A3%E7%A0%81%E5%92%8C%E6%91%B8%E9%B1%BC&descAlignY=72&descSize=16" />
+<p align="center">
+  <b>gulinb666</b> · 写 Java 的，偶尔写点前端
+</p>
 
-<a href="#">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FF6FA5&center=true&vCenter=true&width=520&lines=%E4%BD%A0%E5%A5%BD%E5%91%80%EF%BC%8C%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0%E6%88%91%E7%9A%84%E5%B0%8F%E5%B1%8B+%E2%9C%A8;%E5%9C%A8%E8%BF%99%E9%87%8C%E6%94%B6%E9%9B%86%E4%B8%80%E4%BA%9B%E5%B0%8F%E4%B8%9C%E8%A5%BF+%F0%9F%8E%80;%E6%84%BF%E4%BD%A0%E4%BB%8A%E5%A4%A9%E4%B9%9F%E4%B8%8D%E8%A6%81%E5%86%99+bug+%F0%9F%8C%B8" alt="typing" />
-</a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=22&pause=1200&color=FF4D8D&background=FFE4EC&height=76&center=true&vCenter=true&width=860&lines=%E4%BD%A0%E5%A5%BD%E5%91%80%EF%BC%8C%E6%88%91%E6%98%AF%E6%AE%8B%E9%A2%9C%3B%E7%99%BD%E5%A4%A9%E5%86%99%20Java%EF%BC%8C%E6%99%9A%E4%B8%8A%E5%86%99%20bug%3B%E6%9C%80%E8%BF%91%E5%9C%A8%E8%B7%9F%20Spring%20Cloud%20%E6%AD%BB%E7%A3%95%3B%E5%86%99%E5%AE%8C%E8%BF%99%E6%AE%B5%E5%B0%B1%E5%8E%BB%E7%9D%A1%E8%A7%89" alt="typing" />
+</p>
 
-<a href="#"><img src="https://img.shields.io/badge/☕_状态-摸鱼中-ff9ecd?style=for-the-badge&labelColor=ffe3ef"/></a>
-<a href="#"><img src="https://img.shields.io/badge/🌙_心情-想睡了-ffb7d5?style=for-the-badge&labelColor=ffeaf3"/></a>
-<a href="#"><img src="https://img.shields.io/badge/💗_爱好-折腾小站-ffa8c5?style=for-the-badge&labelColor=fff0f7"/></a>
+<p align="center">
+  <img src="https://api.iconify.design/mdi/circle.svg?color=%23ffc9db&height=7" />&nbsp;&nbsp;
+  <img src="https://api.iconify.design/mdi/circle.svg?color=%23ffb3cc&height=7" />&nbsp;&nbsp;
+  <img src="https://api.iconify.design/mdi/circle.svg?color=%23ffc9db&height=7" />
+</p>
 
-</div>
+<h3 align="center">
+  <img src="https://api.iconify.design/mdi/account-heart-outline.svg?color=%23ff4d8d&height=18" /> 关于我
+</h3>
 
-<div align="center">
+<p align="center">
+  <img src="https://placehold.co/132x4/ffd9e6/ffd9e6.png" alt="" />
+</p>
 
-### 🍓 关于我
+<p align="center">
+  <img src="https://api.iconify.design/mdi/account-outline.svg?color=%23ff8fb1&height=15" />&nbsp; <b>叫我</b>　残颜就行<br>
+  <img src="https://api.iconify.design/mdi/laptop.svg?color=%23ff8fb1&height=15" />&nbsp; <b>在写</b>　Java 后端，偶尔被拉去写前端<br>
+  <img src="https://api.iconify.design/mdi/book-open-page-variant-outline.svg?color=%23ff8fb1&height=15" />&nbsp; <b>在学</b>　Spring Cloud，进度随缘<br>
+  <img src="https://api.iconify.design/mdi/heart-outline.svg?color=%23ff8fb1&height=15" />&nbsp; <b>喜欢</b>　草莓、猫，还有凌晨三点的键盘声<br>
+  <img src="https://api.iconify.design/mdi/email-outline.svg?color=%23ff8fb1&height=15" />&nbsp; <b>找我</b>　gulinb666@163.com<br>
+  <img src="https://api.iconify.design/mdi/qqchat.svg?color=%23ff8fb1&height=15" />&nbsp; <b>QQ</b>　1724989963<br>
+  <img src="https://api.iconify.design/mdi/bug-outline.svg?color=%23ff8fb1&height=15" />&nbsp; <b>毛病</b>　写得慢，但改 bug 有耐心
+</p>
 
-小小的一个人，喜欢把乱七八糟的想法做成网页<br>
-白天在代码里找 bug，晚上在小站里修灯<br>
-不爱说大道理，只想做得漂亮一点点 ✨
+<h3 align="center">
+  <img src="https://api.iconify.design/mdi/code-tags.svg?color=%23ff4d8d&height=18" /> 技术栈
+</h3>
 
-</div>
+<p align="center">
+  <img src="https://placehold.co/132x4/ffd9e6/ffd9e6.png" alt="" />
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="https://api.iconify.design/logos/java.svg?height=34" alt="java" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://api.iconify.design/logos/c.svg?height=34" alt="c" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://api.iconify.design/logos/c-plusplus.svg?height=34" alt="c++" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://api.iconify.design/logos/html-5.svg?height=34" alt="html" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://api.iconify.design/logos/css-3.svg?height=34" alt="css" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://api.iconify.design/logos/javascript.svg?height=34" alt="js" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://api.iconify.design/devicon/php.svg?height=34" alt="php" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://api.iconify.design/logos/spring-icon.svg?height=34" alt="spring" />
+</p>
 
-### 🌸 来找我玩
+<p align="center">
+  <img src="https://api.iconify.design/logos/mysql-icon.svg?height=34" alt="mysql" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://api.iconify.design/logos/redis.svg?height=34" alt="redis" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://api.iconify.design/logos/git-icon.svg?height=34" alt="git" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://api.iconify.design/mdi/github.svg?color=%23ff6fa5&height=34" alt="github" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://api.iconify.design/logos/linux-tux.svg?height=34" alt="linux" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://api.iconify.design/logos/intellij-idea.svg?height=34" alt="idea" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://api.iconify.design/logos/visual-studio-code.svg?height=34" alt="vscode" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://api.iconify.design/logos/bootstrap.svg?height=34" alt="bootstrap" />
+</p>
 
-<a href="#"><img src="https://img.shields.io/badge/博客-残颜个人博客-ff6fa5?style=for-the-badge&logo=Blogger&logoColor=white"/></a>
-<a href="#"><img src="https://img.shields.io/badge/资源库-残颜资源-ff8fb4?style=for-the-badge&logo=BookStack&logoColor=white"/></a>
-<a href="#"><img src="https://img.shields.io/badge/导航-残颜导航-ffa8c5?style=for-the-badge&logo=GoogleChrome&logoColor=white"/></a>
-<a href="#"><img src="https://img.shields.io/badge/工具-残颜工具大全-ffb7d5?style=for-the-badge&logo=Tools&logoColor=white"/></a>
-<br>
-<a href="#"><img src="https://img.shields.io/badge/Bilibili-残颜-ff9ecd?style=for-the-badge&logo=Bilibili&logoColor=white"/></a>
-<a href="#"><img src="https://img.shields.io/badge/CSDN-残颜-f9a8d4?style=for-the-badge&logo=CSDN&logoColor=white"/></a>
-<a href="#"><img src="https://img.shields.io/badge/掘金-残颜-ff7ab6?style=for-the-badge&logo=Juejin&logoColor=white"/></a>
-<a href="#"><img src="https://img.shields.io/badge/游戏-残颜游戏-ffc2dd?style=for-the-badge&logo=GameJolt&logoColor=white"/></a>
+<p align="center">
+  <img src="https://img.shields.io/badge/PHP-ff4d8d?style=flat-square&logo=php&logoColor=white" alt="php" />
+  <img src="https://img.shields.io/badge/Java-ff5c95?style=flat-square&logo=openjdk&logoColor=white" alt="java" />
+  <img src="https://img.shields.io/badge/Vue-e8439a?style=flat-square&logo=vuedotjs&logoColor=white" alt="vue" />
+  <img src="https://img.shields.io/badge/Spring_Cloud-d93fa6?style=flat-square&logo=spring&logoColor=white" alt="springcloud" />
+</p>
 
-</div>
+<h3 align="center">
+  <img src="https://api.iconify.design/mdi/chart-line.svg?color=%23ff4d8d&height=18" /> 在 GitHub 上
+</h3>
 
-<div align="center">
+<p align="center">
+  <img src="https://placehold.co/132x4/ffd9e6/ffd9e6.png" alt="" />
+</p>
 
-### 🎀 我玩过的东西
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=gulinb666&hide_border=true&border_radius=16&background=FFF0F5&stroke=FFC9DB&ring=FF8FB1&fire=FF5C8A&currStreakNum=FF5C8A&currStreakLabel=FF5C8A&sideNums=C86A8A&sideLabels=C86A8A&dates=B99AA7" alt="streak" />
+</p>
 
-<img src="https://img.shields.io/badge/Java-ff6fa5?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/C-ff8fb4?style=flat-square&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-ffa8c5?style=flat-square&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-ffb7d5?style=flat-square&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-ffc2dd?style=flat-square&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/Bootstrap-f9a8d4?style=flat-square&logo=bootstrap&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring-ff9ecd?style=flat-square&logo=spring&logoColor=white"/>
-<img src="https://img.shields.io/badge/PHP-ffbcd9?style=flat-square&logo=php&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-ffd6e8?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-ff7ab6?style=flat-square&logo=git&logoColor=white"/>
+<p align="center">
+  <img src="https://img.shields.io/github/followers/gulinb666?label=followers&style=flat-square&color=ff5c95&labelColor=ff9ec0&logo=github&logoColor=white" alt="followers" />
+  <img src="https://img.shields.io/github/stars/gulinb666?label=stars&style=flat-square&color=ff5c95&labelColor=ff9ec0&logo=github&logoColor=white" alt="stars" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=gulinb666.gulinb666&left_color=ffb3cc&right_color=ff5c95" alt="visitors" />
+</p>
 
-</div>
+<h3 align="center">
+  <img src="https://api.iconify.design/mdi/link-variant.svg?color=%23ff4d8d&height=18" /> 别的都在这儿
+</h3>
 
-<div align="center">
+<p align="center">
+  <img src="https://placehold.co/132x4/ffd9e6/ffd9e6.png" alt="" />
+</p>
 
-### ☁️ 一点点数据
+<p align="center">
+  <a href=""><img src="https://img.shields.io/badge/博客 · 残颜个人博客-ff4d8d?style=for-the-badge&logo=rss&logoColor=white" alt="blog" /></a>
+  <a href=""><img src="https://img.shields.io/badge/游戏 · 残颜小游戏-ff5c95?style=for-the-badge&logo=itchdotio&logoColor=white" alt="game" /></a>
+  <a href=""><img src="https://img.shields.io/badge/资源 · 残颜资源库-f779ac?style=for-the-badge&logo=googledrive&logoColor=white" alt="res" /></a>
+  <a href=""><img src="https://img.shields.io/badge/导航 · 残颜导航-e885bb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="nav" /></a>
+  <a href=""><img src="https://img.shields.io/badge/工具 · 残颜工具箱-d891c8?style=for-the-badge&logo=gnubash&logoColor=white" alt="tools" /></a>
+  <a href=""><img src="https://img.shields.io/badge/CSDN · 残颜-c79cd3?style=for-the-badge&logo=csdn&logoColor=white" alt="csdn" /></a>
+  <a href=""><img src="https://img.shields.io/badge/掘金 · 残颜-b8a6dd?style=for-the-badge&logo=juejin&logoColor=white" alt="juejin" /></a>
+  <a href=""><img src="https://img.shields.io/badge/Bilibili · 残颜-ff7fae?style=for-the-badge&logo=bilibili&logoColor=white" alt="bilibili" /></a>
+</p>
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=gulinb666&show_icons=true&hide_border=true&bg_color=fff0f6&title_color=ff5f9e&icon_color=ff8fb4&text_color=8a6a76" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gulinb666&layout=compact&hide_border=true&bg_color=fff0f6&title_color=ff5f9e&text_color=8a6a76" />
+<p align="center">
+  <img src="https://api.iconify.design/mdi/circle.svg?color=%23ffc9db&height=7" />&nbsp;&nbsp;
+  <img src="https://api.iconify.design/mdi/circle.svg?color=%23ffb3cc&height=7" />&nbsp;&nbsp;
+  <img src="https://api.iconify.design/mdi/circle.svg?color=%23ffc9db&height=7" />
+</p>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=gulinb666&hide_border=true&background=fff0f6&ring=ff8fb4&fire=ff5f9e&currStreakLabel=ff5f9e&sideLabels=ff5f9e&dates=ffa8c5" />
+<p align="center">
+  <i>bug 会有的，草莓也会有的。</i>
+</p>
 
-<img src="https://komarev.com/ghpvc/?username=gulinb666&label=来过的朋友&color=ff8fb4&style=flat-square" />
-
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=ff6fa5,ff8fb4,ffb3d1&height=120&section=footer" />
-
-<sub>谢谢你来过 · 记得早点睡 🌙</sub>
-
-</div>
+<p align="center">
+  <i>先跑通，才好看。</i>
+</p>
